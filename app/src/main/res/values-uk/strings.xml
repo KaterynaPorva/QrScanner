@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">QR Сканер</string>
+    <string name="btn_scan">Сканувати QR-код</string>
+    <string name="result_placeholder">Тут з’явиться розшифрована інформація</string>
+    <string name="scan_prompt">Наведіть камеру на QR-код</string>
+    <string name="scan_cancelled">Сканування скасовано</string>
+    <string name="btn_open_link">Відкрити посилання</string>
+    <string name="btn_copy">Копіювати текст</string>
+    <string name="copied_toast">Скопійовано в буфер обміну</string>
+    <string name="lang_label">Мова:</string>
+</resources>

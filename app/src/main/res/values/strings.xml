@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">QR Scanner</string>
+    <string name="btn_scan">Scan QR Code</string>
+    <string name="result_placeholder">Scanned result will appear here</string>
+    <string name="scan_prompt">Point the camera at a QR code</string>
+    <string name="scan_cancelled">Scanning cancelled</string>
+    <string name="btn_open_link">Open Link</string>
+    <string name="btn_copy">Copy Text</string>
+    <string name="copied_toast">Copied to clipboard</string>
+    <string name="lang_label">Language:</string>
+</resources>
