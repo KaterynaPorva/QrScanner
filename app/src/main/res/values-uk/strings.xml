@@ -4,8 +4,43 @@
     <string name="result_placeholder">Тут з’явиться розшифрована інформація</string>
     <string name="scan_prompt">Наведіть камеру на QR-код</string>
     <string name="scan_cancelled">Сканування скасовано</string>
-    <string name="btn_open_link">Відкрити посилання</string>
     <string name="btn_copy">Копіювати текст</string>
     <string name="copied_toast">Скопійовано в буфер обміну</string>
+    <string name="clipboard_label">Результат QR</string>
     <string name="lang_label">Мова:</string>
+    <string name="error_no_app">Не знайдено застосунку для виконання цієї дії</string>
+
+    <!-- Типи розпізнаного вмісту -->
+    <string name="type_url">Посилання</string>
+    <string name="type_email">Електронна пошта</string>
+    <string name="type_phone">Номер телефону</string>
+    <string name="type_sms">SMS-повідомлення</string>
+    <string name="type_wifi">Мережа Wi-Fi</string>
+    <string name="type_geo">Геолокація</string>
+    <string name="type_contact">Контакт</string>
+    <string name="type_text">Текст</string>
+
+    <!-- Підписи полів; %1$s — значення -->
+    <string name="field_network">Мережа: %1$s</string>
+    <string name="field_password">Пароль: %1$s</string>
+    <string name="field_security">Захист: %1$s</string>
+    <string name="field_security_none">Захист: відсутній</string>
+    <string name="field_hidden">Прихована мережа</string>
+    <string name="field_to">Кому: %1$s</string>
+    <string name="field_subject">Тема: %1$s</string>
+    <string name="field_message">Повідомлення: %1$s</string>
+    <string name="field_name">Ім’я: %1$s</string>
+    <string name="field_phone">Телефон: %1$s</string>
+    <string name="field_email">Пошта: %1$s</string>
+    <string name="field_coordinates">Координати: %1$s, %2$s</string>
+
+    <!-- Дії для розпізнаного вмісту -->
+    <string name="action_open_link">Відкрити посилання</string>
+    <string name="action_send_email">Написати лист</string>
+    <string name="action_call">Зателефонувати</string>
+    <string name="action_send_sms">Надіслати SMS</string>
+    <string name="action_copy_password">Копіювати пароль</string>
+    <string name="action_wifi_settings">Налаштування Wi-Fi</string>
+    <string name="action_show_map">Показати на карті</string>
+    <string name="action_add_contact">Додати контакт</string>
 </resources>

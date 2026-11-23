@@ -4,8 +4,46 @@
     <string name="result_placeholder">Scanned result will appear here</string>
     <string name="scan_prompt">Point the camera at a QR code</string>
     <string name="scan_cancelled">Scanning cancelled</string>
-    <string name="btn_open_link">Open Link</string>
     <string name="btn_copy">Copy Text</string>
     <string name="copied_toast">Copied to clipboard</string>
+    <string name="clipboard_label">QR result</string>
     <string name="lang_label">Language:</string>
+    <!-- Language names are shown in their own language, so they are not translated. -->
+    <string name="lang_uk" translatable="false">Українська</string>
+    <string name="lang_en" translatable="false">English</string>
+    <string name="error_no_app">No app found to perform this action</string>
+
+    <!-- Detected content types -->
+    <string name="type_url">Link</string>
+    <string name="type_email">Email</string>
+    <string name="type_phone">Phone number</string>
+    <string name="type_sms">SMS</string>
+    <string name="type_wifi">Wi-Fi network</string>
+    <string name="type_geo">Location</string>
+    <string name="type_contact">Contact</string>
+    <string name="type_text">Text</string>
+
+    <!-- Field labels; %1$s is the value -->
+    <string name="field_network">Network: %1$s</string>
+    <string name="field_password">Password: %1$s</string>
+    <string name="field_security">Security: %1$s</string>
+    <string name="field_security_none">Security: none</string>
+    <string name="field_hidden">Hidden network</string>
+    <string name="field_to">To: %1$s</string>
+    <string name="field_subject">Subject: %1$s</string>
+    <string name="field_message">Message: %1$s</string>
+    <string name="field_name">Name: %1$s</string>
+    <string name="field_phone">Phone: %1$s</string>
+    <string name="field_email">Email: %1$s</string>
+    <string name="field_coordinates">Coordinates: %1$s, %2$s</string>
+
+    <!-- Actions for detected content -->
+    <string name="action_open_link">Open Link</string>
+    <string name="action_send_email">Send Email</string>
+    <string name="action_call">Call</string>
+    <string name="action_send_sms">Send SMS</string>
+    <string name="action_copy_password">Copy Password</string>
+    <string name="action_wifi_settings">Wi-Fi Settings</string>
+    <string name="action_show_map">Show on Map</string>
+    <string name="action_add_contact">Add Contact</string>
 </resources>
